@@ -66,7 +66,7 @@ The `increase_speed()` method manages traffic speed progression when the player 
 
 When `level_complete` evaluates to `True`, the method uses the relationship between the game level and the list index to retrieve the appropriate speed from `self.pace`.
 
-Since Python list indices begin at 0 while the game levels begin at 1, I use `index = level - 1` to obtain the corresponding speed value. The retrieved value is then assigned to `self.traffic_speed`, updating the traffic speed for the next level.\
+Since Python list indices begin at 0 while the game levels begin at 1, I use `index = level - 1` to obtain the corresponding speed value. The retrieved value is then assigned to `self.traffic_speed`, updating the traffic speed for the next level.
 
 Level-to-index relationship
 Game level	List index
